@@ -138,23 +138,23 @@ header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.94);backdro
 .trust{display:flex;justify-content:center;flex-wrap:wrap;gap:12px 36px;margin-top:56px;font-weight:700;font-size:.95rem}
 .trust span b{color:var(--brand-dark)}
 /* 到府面交照片 */
-.hero-photo{margin:56px 0 0;text-align:left}
-.hero-photo img{width:100%;aspect-ratio:21/10;object-fit:cover;object-position:center 38%;border-radius:24px}
-.hero-photo figcaption{color:var(--sub);margin-top:14px;font-size:.96rem}
+.hero-photo{margin:44px auto 0;max-width:920px;text-align:left}
+.hero-photo img{width:100%;height:min(34vw,360px);object-fit:cover;object-position:center 38%;border-radius:24px}
+.hero-photo figcaption{color:var(--sub);margin-top:12px;font-size:.94rem}
 .hero-photo figcaption b{color:var(--ink)}
 .door-photos{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:44px 0 0}
 .door-photos figure{margin:0}
-.door-photos img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:20px}
+.door-photos img{width:100%;height:210px;object-fit:cover;border-radius:20px}
 .door-photos figcaption{margin-top:14px}
 .door-photos figcaption b{display:block;font-size:1.08rem}
 .door-photos figcaption span{display:block;color:var(--sub);margin-top:2px;font-size:.95rem}
 @media(max-width:760px){
-  .hero-photo{margin-top:44px}
-  .hero-photo img{aspect-ratio:16/11;border-radius:18px}
+  .hero-photo{margin-top:32px}
+  .hero-photo img{height:190px;border-radius:18px}
   .door-photos{grid-template-columns:1fr 1fr;gap:20px 14px;margin-top:36px}
   .door-photos figure:first-child{grid-column:1/-1}
-  .door-photos figure:first-child img{aspect-ratio:16/10}
-  .door-photos img{aspect-ratio:1/1;border-radius:16px}
+  .door-photos figure:first-child img{height:180px}
+  .door-photos img{height:130px;border-radius:16px}
   .door-photos figcaption b{font-size:1rem}
   .door-photos figcaption span{font-size:.9rem;line-height:1.65}
 }
