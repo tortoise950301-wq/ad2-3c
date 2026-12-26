@@ -20,14 +20,14 @@
 <meta name="twitter:description" content="二手 iPhone 現貨實拍挑機，機況照實講；舊 iPhone 線上估價，扣款寫清楚。全台到府面交，功能保固 1 個月。">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"LocalBusiness","@id":"#business","name":"阿迪二手機 AD2 嚴選3C","alternateName":"AD2 嚴選3C","description":"台中二手機買賣與 iPhone 收購：二手 iPhone 現貨實拍挑機、舊 iPhone 線上估價，誠實透明、機況照實講。沒有實體店，全台業務到府面交。","telephone":"+886-966-220-779","areaServed":[{"@type":"City","name":"台中市"},{"@type":"Country","name":"台灣"}],"knowsAbout":["台中二手機","二手 iPhone 買賣","iPhone 收購","到府面交"],"sameAs":["https://www.instagram.com/ad2_3c/","https://shopee.tw/mpxl1nar7u"]},
+{"@type":"LocalBusiness","@id":"#business","name":"阿迪二手機 AD2 嚴選3C","alternateName":"AD2 嚴選3C","description":"台中二手機買賣與 iPhone 收購：二手 iPhone 現貨實拍挑機、舊 iPhone 線上估價，誠實透明、機況照實講。沒有實體店，全台業務到府面交。","telephone":"+886-966-220-779","areaServed":[{"@type":"City","name":"台中市"},{"@type":"Country","name":"台灣"}],"knowsAbout":["台中二手機","二手 iPhone 買賣","iPhone 收購","到府面交"],"sameAs":["https://www.instagram.com/ad2_3c/","https://shopee.tw/mpxl1nar7u","https://myship.7-11.com.tw/general/detail/GM2609186590652"]},
 {"@type":"FAQPage","@id":"#faq","mainEntity":[
 {"@type":"Question","name":"清單上沒看到我要的型號，怎麼辦？","acceptedAnswer":{"@type":"Answer","text":"「買手機」頁籤裡就是目前全部 169 台現貨。沒看到你要的型號，直接問 LINE 客服，有即將到貨的也會回你。"}},
 {"@type":"Question","name":"「有瑕疵／維修，看詳情」是什麼意思？","acceptedAnswer":{"@type":"Answer","text":"代表這台有登記的瑕疵或維修紀錄，我們照實標出來。點進去詢問客服，會把詳細狀況與實拍傳給你確認再決定。"}},
 {"@type":"Question","name":"我的 iPhone 很舊、電池很差，還能賣嗎？","acceptedAnswer":{"@type":"Answer","text":"可以估。切到「賣手機估價」頁籤，iPhone 11 以上分步選，電池、刮傷、換過的零件、功能異常、無盒都會逐項扣款列明細，馬上看預估區間。無法開機或進水機不線上報價，實機檢測依零件價值評估；更舊的機型先問客服。"}},
 {"@type":"Question","name":"買的二手機有保固嗎？","acceptedAnswer":{"@type":"Answer","text":"有，功能保固 1 個月。出貨前檢測確認，收到請全程錄影拆封並立即確認。保固內有非人為損壞的功能問題，先聯絡 LINE 客服，我們會請物流人員到府回收，寄到土城給維修師維修，修完再寄回給你；不含週六、週日，最快 3 天。"}},
 {"@type":"Question","name":"可以面交嗎？你們有店面嗎？","acceptedAnswer":{"@type":"Answer","text":"我們主要做電商平台、沒有實體店，全台都有業務到府面交。買機也可蝦皮下單，有平台交易保障。"}},
-{"@type":"Question","name":"付款方式有哪些？可以分期嗎？","acceptedAnswer":{"@type":"Answer","text":"可以。付款可 LINE Pay，也可信用卡分期。分期期數與實際付款方式，下單或面交前先跟 LINE 客服確認，談好再成交。"}}
+{"@type":"Question","name":"付款方式有哪些？可以匯款寄送或分期嗎？","acceptedAnswer":{"@type":"Answer","text":"可以匯款寄送：購物車結帳先複製訂單明細，加 LINE 客服 0966220779 貼上明細確認匯款，官網不公布匯款帳號；確認入帳後寄順豐速運，不含週六、週日，中午左右完成下單最快隔天到。付款也可 LINE Pay、信用卡分期，下單或面交前先跟 LINE 客服確認。"}}
 ]}]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -75,6 +75,55 @@ header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.94);backdro
 .hero-cta{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:42px}
 .hero-cta .btn{padding:15px 30px;font-size:1.02rem}
 .btn.shopee{border-color:#f5c9a8;color:var(--brand-dark);background:var(--brand-soft)}
+.btn.myship{border-color:#9fd8b4;color:#04703a;background:#eefaf2}
+.cart-btn{position:relative;padding:10px 14px}
+.cart-badge{position:absolute;top:-7px;right:-7px;min-width:22px;height:22px;border-radius:999px;
+  background:var(--brand);color:#fff;font-size:.78rem;font-weight:900;display:grid;place-items:center;padding:0 6px}
+.item-main{display:block;width:100%;padding:0;border:0;background:none;cursor:pointer;text-align:left;color:var(--ink)}
+.add-cart{display:block;width:calc(100% - 32px);margin:0 16px 16px;padding:11px 10px;border-radius:12px;
+  border:1.5px solid var(--brand);background:#fff;color:var(--brand-dark);font-weight:900;cursor:pointer}
+.add-cart:hover{background:var(--brand-soft)}
+.add-cart.in{background:var(--brand);color:#fff}
+.check-tag{display:inline-block;background:#f1f1f1;color:#8a8a8a;border-radius:6px;padding:0 7px;font-size:.74rem;font-weight:700;margin-left:8px;vertical-align:1px}
+@media(max-width:640px){.add-cart{width:calc(100% - 24px);margin:0 12px 12px;padding:10px 4px;font-size:.94rem}}
+#cartDlg{margin:0 0 0 auto;height:100dvh;max-height:100dvh;width:min(430px,94vw);max-width:94vw;border-radius:22px 0 0 22px}
+#cartDlg .dlg{display:flex;flex-direction:column;height:100%;padding:26px 24px calc(20px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+.cart-list{flex:1;overflow-y:auto;margin:14px -4px 0;padding:0 4px}
+.cart-row{display:flex;gap:14px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}
+.cart-row img,.cart-thumb{width:58px;height:72px;flex:none;border-radius:10px;object-fit:cover;background:var(--soft)}
+.cart-thumb{display:grid;place-items:center;color:var(--sub);font-size:.72rem;text-align:center;padding:4px}
+.cart-row .ci{flex:1;min-width:0}
+.cart-row b{display:block;line-height:1.45}
+.cart-row .cs{color:var(--sub);font-size:.88rem}
+.cart-row .cp{font-weight:900;margin-top:2px}
+.cart-remove{flex:none;border:0;background:var(--soft);width:40px;height:40px;min-height:40px;border-radius:50%;cursor:pointer;color:var(--sub);font-size:1.1rem}
+.cart-empty{text-align:center;color:var(--sub);padding:56px 10px}
+.cart-foot{border-top:1px solid var(--line);padding-top:18px;margin-top:6px}
+.cart-total{display:flex;justify-content:space-between;align-items:baseline;font-weight:900;font-size:1.15rem}
+.cart-total .amt{font-size:1.5rem;color:var(--brand-dark)}
+.cart-note{color:var(--sub);font-size:.9rem;margin:10px 0 16px}
+.cart-foot .btn{margin-top:10px}
+.cart-clear{display:block;margin:14px auto 0;border:0;background:none;color:var(--sub);cursor:pointer;text-decoration:underline;min-height:40px}
+.cart-clock{font-weight:900;font-size:.86rem;color:var(--brand-dark);font-variant-numeric:tabular-nums}
+.cart-clock.urgent{color:#c81e1e}
+.cart-deadline{margin-top:16px;background:var(--brand-soft);color:var(--brand-dark);border-radius:14px;padding:13px 16px;font-weight:700;line-height:1.6}
+.cart-deadline b{font-size:1.18rem;font-variant-numeric:tabular-nums}
+.cart-deadline.urgent{background:#fdecec;color:#b42318}
+.cart-deadline.done{background:#eefaf2;color:#04703a}
+#toast{position:fixed;left:50%;transform:translate(-50%,16px);bottom:calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  z-index:60;background:#191919;color:#fff;border-radius:999px;padding:10px 12px 10px 22px;display:flex;gap:14px;align-items:center;
+  font-weight:700;transition:transform .2s;box-shadow:0 12px 32px rgba(0,0,0,.25);max-width:calc(100vw - 32px)}
+#toast.show{transform:translate(-50%,0)}
+#toast button{border:0;background:var(--brand);color:#fff;font-weight:900;border-radius:999px;padding:8px 16px;cursor:pointer;min-height:40px;flex:none}
+#toast span{line-height:1.5}
+#checkoutLineBtn{display:block;text-align:center}
+@media(max-width:640px){
+  #toast{width:calc(100vw - 32px);border-radius:22px;justify-content:space-between;padding:12px 12px 12px 18px}
+  .cart-note{font-size:.86rem;line-height:1.65;margin:8px 0 12px}
+  .cart-foot .btn{padding:10px 14px}
+  .cart-deadline{padding:11px 14px;margin-top:12px}
+}
+@media(max-width:640px){header .btn.shopee{display:none}}
 .contrast{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:72px;text-align:left}
 .contrast>div{padding:6px 34px}
 .contrast>div+div{border-left:1px solid var(--line)}
@@ -283,6 +332,11 @@ dialog::backdrop{background:rgba(0,0,0,.45)}
     <a class="brand" href="#top"><span class="mark">AD2</span><span>阿迪二手機<small>嚴選 3C</small></span></a>
     <span class="spacer"></span>
     <a class="btn shopee" href="https://shopee.tw/mpxl1nar7u" target="_blank" rel="noopener">蝦皮賣場</a>
+    <button class="btn cart-btn" type="button" id="cartBtn" aria-label="打開購物車">
+      <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+      <span class="cart-clock" id="cartClock" hidden aria-hidden="true">30:00</span>
+      <span class="cart-badge" id="cartBadge" hidden>0</span>
+    </button>
     <button class="btn line" type="button" data-line><b>LINE</b> 客服</button>
   </div>
 </header>
@@ -295,6 +349,7 @@ dialog::backdrop{background:rgba(0,0,0,.45)}
         <button class="btn primary" type="button" data-goto="buy">看現貨挑機</button>
         <button class="btn" type="button" data-goto="sell">舊機線上估價</button>
         <a class="btn shopee" href="https://shopee.tw/mpxl1nar7u" target="_blank" rel="noopener">蝦皮賣場直接逛 →</a>
+        <a class="btn myship" href="https://myship.7-11.com.tw/general/detail/GM2609186590652" target="_blank" rel="noopener">賣貨便下單 →</a>
       </div>
       <div class="contrast">
         <div><b>不用跑門市</b><span>我們沒有實體店，業務到你指定的地點，買賣在家就能完成。</span></div>
@@ -305,7 +360,7 @@ dialog::backdrop{background:rgba(0,0,0,.45)}
         <span>蝦皮評價 <b>5.0</b></span>
         <span>功能保固 <b>1 個月</b></span>
         <span>現貨 <b>169 台</b>實拍挑機</span>
-        <span>付款可 <b>LINE Pay・信用卡分期</b></span>
+        <span>付款可 <b>匯款・LINE Pay・信用卡分期</b></span>
       </div>
     </div>
   </div>
@@ -331,7 +386,7 @@ dialog::backdrop{background:rgba(0,0,0,.45)}
     <div class="wrap">
       <div class="sec-head">
         <h2>二手 iPhone 現貨 169 台</h2>
-        <p>搜尋型號或編號，或用容量、價格、電池篩選。每台標編號、電池、外觀等級，瑕疵與維修紀錄照實標。看中哪台，點進去按「詢問這台」把編號傳給 LINE 客服，台中面交或全台到府面交都可以。</p>
+        <p>搜尋型號或編號，或用容量、價格、電池篩選。每台標編號、電池、外觀等級，瑕疵與維修紀錄照實標。看中哪台，按「加入購物車」選好，結帳到 7-ELEVEN 賣貨便下單；<b>加入購物車後請在 30 分鐘內結帳，逾時購物車會自動取消清空</b>。也可以點進去按「詢問這台」把編號傳給 LINE 客服，台中面交或全台到府面交都可以。</p>
       </div>
       <div class="search">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
@@ -368,14 +423,17 @@ dialog::backdrop{background:rgba(0,0,0,.45)}
         換個關鍵字或放寬條件試試，也可以問 LINE 客服有沒有你要的型號即將到貨。
         <div style="margin-top:16px"><button class="btn line" type="button" data-line><b>LINE</b> 問客服</button></div>
       </div>
-      <p class="foot-note">清單更新：2026-12-26，共 169 台現貨，其中 60 台已有本件實拍照片，其餘陸續補齊中；價格與是否仍有現貨，以 AD2 客服回覆為準。</p>
+      <p class="foot-note">清單更新：2026-12-26，共 169 台現貨，其中 60 台已有本件實拍照片，其餘陸續補齊中；價格與是否仍有現貨，以 AD2 客服回覆為準。<br>
+定價方式：官網售價以成本加利潤定價——iPhone 11 以下成本＋NT$1,500，iPhone 12 以上成本＋NT$2,000～3,000。目前逐台成本核對中，標「售價需核對」的機子先依現售價顯示、不亂改價，成交前客服會再確認實際價格。</p>
 
       <div class="rows-simple">
         <h3>買得安心</h3>
         <div class="rowline"><b>瑕疵照實講</b><p>每台標電池健康、外觀等級，有瑕疵或維修紀錄直接寫明，不藏。</p></div>
         <div class="rowline"><b>出貨前檢測</b><p>寄出前功能測試、外觀檢查、系統運作確認，正常才出貨。</p></div>
         <div class="rowline"><b>功能保固 1 個月</b><p>保固內有非人為損壞的功能問題，先聯絡 LINE 客服，我們會請物流人員到府回收，寄到土城給維修師維修，修完再寄回給你；不含週六、週日，最快 3 天。另有加購延長保固可選。</p></div>
-        <div class="rowline"><b>蝦皮或面交都行</b><p>蝦皮下單有平台保障；面交全台到府，當面驗機最安心。</p></div>
+        <div class="rowline"><b>定價寫清楚</b><p>官網售價以成本加利潤定價：iPhone 11 以下成本＋1,500，iPhone 12 以上成本＋2,000～3,000。逐台成本核對中的機子標「售價需核對」，先依現售價顯示，成交前客服再確認，不先報低價再加價。</p></div>
+        <div class="rowline"><b>蝦皮、賣貨便或面交都行</b><p>蝦皮下單有平台保障；官網加入購物車，結帳導到 7-ELEVEN 賣貨便超商取貨付款；面交全台到府，當面驗機最安心。</p></div>
+        <div class="rowline"><b>付款與寄送：匯款寄順豐</b><p>支持匯款後寄出：購物車結帳先複製訂單明細，加 LINE 客服 0966220779 貼上明細確認匯款，官網不公布匯款帳號。確認入帳後寄順豐速運，不含週六、週日，中午左右完成下單最快隔天到。</p></div>
       </div>
     </div>
   </section>
@@ -526,6 +584,8 @@ dialog::backdrop{background:rgba(0,0,0,.45)}
           <button class="btn line" type="button" data-line><b>LINE</b> 加入客服</button></li>
         <li><div><b>蝦皮｜阿迪二手機通訊館</b><span>評價 5.0，現貨實拍與下單都在賣場，可分期、隔日到貨依商品頁為準</span></div>
           <a href="https://shopee.tw/mpxl1nar7u" target="_blank" rel="noopener">去賣場 →</a></li>
+        <li><div><b>賣貨便｜阿迪3C 科技產品・3C好物</b><span>7-ELEVEN 賣貨便下單，超商取貨付款；官網購物車可選賣貨便結帳，或加 LINE 客服確認匯款寄順豐</span></div>
+          <a href="https://myship.7-11.com.tw/general/detail/GM2609186590652" target="_blank" rel="noopener">去賣場 →</a></li>
         <li><div><b>Instagram @ad2_3c</b><span>嚴選3C｜專業二手機估價回收｜到府面交</span></div>
           <a href="https://www.instagram.com/ad2_3c/" target="_blank" rel="noopener">@ad2_3c →</a></li>
         <li><div><b>客服電話 0966-220-779</b><span>賣機估價、買機詢問都可以打</span></div>
@@ -547,8 +607,10 @@ dialog::backdrop{background:rgba(0,0,0,.45)}
           <p>賣手機：先備份資料、登出 iCloud，準備外觀照片與 IMEI／序號給客服確認，業務到府當場檢測、談好馬上付款，不滿意不用賣。買手機：當場看實機、驗功能與機況，確認沒問題再付款。</p></details>
         <details class="faq"><summary>蝦皮下單跟到府面交，差在哪？</summary>
           <p>蝦皮下單有平台交易保障、可分期，適合想用寄送的人，收到請全程錄影拆封確認。到府面交是業務帶機子到你指定的地點，當場驗機再付款；賣舊機也一樣，不用寄手機出去等報價。</p></details>
-        <details class="faq"><summary>付款方式有哪些？可以分期嗎？</summary>
-          <p>可以。付款可 LINE Pay，也可信用卡分期。分期期數與實際付款方式，下單或面交前先跟 LINE 客服確認，談好再成交。</p></details>
+        <details class="faq"><summary>官網可以加入購物車、用賣貨便下單嗎？</summary>
+          <p>可以。在「買手機」現貨卡片按「加入購物車」，點右上角購物車看清單與總價，按結帳會先複製訂單明細、再跳到我們的 7-ELEVEN 賣貨便賣場下單。加入購物車後必須在 30 分鐘內結帳，逾時購物車會自動取消清空，要買請重新加入。也可以選匯款寄順豐：結帳複製明細後加 LINE 客服 0966220779 貼上明細確認匯款（官網不公布匯款帳號），確認入帳後寄順豐速運，不含週六、週日，中午左右完成下單最快隔天到。每台只有 1 台，下單前把明細貼給 LINE 客服確認編號與現貨，確認好再成交。</p></details>
+        <details class="faq"><summary>付款方式有哪些？可以匯款寄送或分期嗎？</summary>
+          <p>可以匯款寄送：購物車結帳先複製訂單明細，加 LINE 客服 0966220779 貼上明細確認匯款，官網不公布匯款帳號；確認入帳後寄順豐速運，不含週六、週日，中午左右完成下單最快隔天到。付款也可 LINE Pay、信用卡分期，分期期數與實際付款方式，下單或面交前先跟 LINE 客服確認，談好再成交。</p></details>
       </div>
     </div>
   </section>
@@ -568,9 +630,10 @@ dialog::backdrop{background:rgba(0,0,0,.45)}
     <p id="dSub" style="color:var(--sub);margin:0"></p>
     <div class="specs" id="dSpecs"></div>
     <p id="dNote" style="color:var(--sub);margin:0 0 6px"></p>
-    <p style="margin:0 0 16px">怎麼買：按下方「詢問這台」，把編號 <b id="dId"></b> 傳給客服，確認現貨、取貨或寄送方式。價格與庫存以客服回覆為準。</p>
+    <p style="margin:0 0 16px">怎麼買：按「加入購物車」結帳到賣貨便下單，加入後請在 30 分鐘內結帳，逾時自動取消；或按「詢問這台」把編號 <b id="dId"></b> 傳給客服，確認現貨、取貨或寄送方式。價格與庫存以客服回覆為準。</p>
     <div class="cta">
       <button class="btn primary" type="button" id="askBtn">詢問這台</button>
+      <button class="btn" type="button" id="dAddCart" style="border-color:var(--brand);color:var(--brand-dark);font-weight:900">加入購物車</button>
       <a class="btn" id="dPhoto" href="#" target="_blank" rel="noopener">看更多實拍</a>
       <a class="btn" href="https://shopee.tw/mpxl1nar7u" target="_blank" rel="noopener">蝦皮賣場</a>
     </div>
@@ -590,6 +653,27 @@ dialog::backdrop{background:rgba(0,0,0,.45)}
     <p style="color:var(--sub);font-size:.9rem">是否仍有現貨，以 AD2 客服回覆為準。</p>
   </div>
 </dialog>
+<dialog id="cartDlg" aria-label="購物車">
+  <div class="dlg">
+    <div>
+      <button class="x" type="button" data-close aria-label="關閉購物車">×</button>
+      <h3 style="font-size:1.4rem">購物車 <span id="cartTitleCount" style="color:var(--brand-dark)"></span></h3>
+      <p style="color:var(--sub);margin:6px 0 0">每台只有 1 台，加入購物車後請在 30 分鐘內結帳，逾時自動取消清空。</p>
+      <div class="cart-deadline" id="cartDeadline" hidden></div>
+    </div>
+    <div class="cart-list" id="cartList"></div>
+    <div class="cart-foot" id="cartFoot">
+      <div class="cart-total"><span>合計</span><span class="amt" id="cartTotal">NT$0</span></div>
+      <p class="cart-note">匯款寄順豐：複製明細加 LINE 客服 0966220779 貼上確認匯款（官網不公布帳號），入帳後寄順豐，不含六日，中午左右下單最快隔天到。價格與庫存以客服回覆為準。</p>
+      <a class="btn primary block" id="checkoutBtn" href="https://myship.7-11.com.tw/general/detail/GM2609186590652" target="_blank" rel="noopener">複製明細並前往賣貨便結帳</a>
+      <button class="btn block line" type="button" id="checkoutLineBtn">複製明細，<b>LINE</b> 客服確認匯款寄順豐</button>
+      <button class="btn block" type="button" id="cartCopyBtn">只複製訂單明細</button>
+      <p class="copied" id="cartState" style="min-height:24px;margin:8px 0 0" aria-live="polite"></p>
+      <button class="cart-clear" type="button" id="cartClear">清空購物車</button>
+    </div>
+  </div>
+</dialog>
+<div id="toast" role="status" hidden><span id="toastText">已加入購物車</span><button type="button" id="toastView">看購物車</button></div>
 <dialog id="lineDlg" aria-label="加入 AD2 客服 LINE">
   <div class="dlg">
     <button class="x" type="button" data-close aria-label="關閉">×</button>
@@ -603,7 +687,7 @@ dialog::backdrop{background:rgba(0,0,0,.45)}
     <ul class="steps">
       <li>LINE 首頁點「加入好友」→「搜尋」</li>
       <li>選「電話號碼」，貼上號碼搜尋</li>
-      <li>加入後，把想詢問的商品編號或估價訊息傳給客服</li>
+      <li>加入後，貼上訂單明細確認匯款，或把想詢問的商品編號／估價訊息傳給客服</li>
     </ul>
   </div>
 </dialog>
@@ -856,6 +940,26 @@ dialog::backdrop{background:rgba(0,0,0,.45)}
     {"id":"11334","cat":"AirPods","model":"AirPods 2","cap":"","color":"白","price":2699,"battery":100,"grade":"A","note":1}
   ];
   INVENTORY.forEach(function(i){i.cap=String(i.cap||"").replace(/GB$/i,"G");});
+  /* ===== 定價規則（2026-12-26）=====
+     官網售價 = 成本 + 利潤：
+       iPhone 11 以下（含 11 系列）：成本 + NT$1,500
+       iPhone 12 以上及其他品類：成本 + NT$2,000～3,000
+         （外觀 S／A 級 +3,000、B 級 +2,500、其餘 +2,000）
+     現貨資料目前無成本欄位：不亂改現售價，沿用現售價推估，
+     標示 needsCheck（畫面顯示「售價需核對」）；成本欄位補齊後，
+     下方邏輯會自動依上式重算售價並取消標示。 */
+  function markupFor(it){
+    var m=/iPhone\s*(\d+)/i.exec(it.model||"");
+    if(m&&+m[1]<=11)return 1500;
+    if(it.grade==="S"||it.grade==="A")return 3000;
+    if(it.grade==="B")return 2500;
+    return 2000;
+  }
+  INVENTORY.forEach(function(it){
+    it.listedPrice=it.price;
+    if(it.cost!=null){it.price=it.cost+markupFor(it);it.needsCheck=false;}
+    else{it.needsCheck=true;}
+  });
   var CATS=["全部","手機","平板","Apple Watch","AirPods","遊戲機"];
   var S={q:"",cat:"全部",cap:"",price:"",bat:0,sort:"new"};
   var grid=document.getElementById("grid"),count=document.getElementById("count"),empty=document.getElementById("empty");
@@ -896,21 +1000,28 @@ dialog::backdrop{background:rgba(0,0,0,.45)}
     count.innerHTML="共 <b>"+list.length+"</b> 台";
     grid.innerHTML="";empty.classList.toggle("hidden",list.length>0);
     list.forEach(function(it,idx){
-      var b=document.createElement("button");b.type="button";b.className="item";
+      var b=document.createElement("article");b.className="item";
       var spec=[it.cap,it.color].filter(Boolean).join(" · ");
-      b.setAttribute("aria-label",it.model+" "+spec+"，編號 "+it.id);
       var fb='<div><b>'+esc(it.model)+'</b><span>照片整理中，詢問客服看實拍</span></div>';
       var ph=PHOTOS[it.id]?'<div class="ph"><img src="'+esc(PHOTOS[it.id])+'" alt="'+esc(it.model)+' '+esc(spec)+' 實拍照片" loading="'+(idx<8?"eager":"lazy")+'" referrerpolicy="no-referrer" onerror="this.nextElementSibling.hidden=false;this.remove()"><div class="ph-fb" hidden>'+fb+'</div></div>'
         :'<div class="ph ph-empty">'+fb+'</div>';
-      b.innerHTML=ph+
+      b.innerHTML='<button type="button" class="item-main" aria-label="'+esc(it.model+" "+spec+"，編號 "+it.id)+'">'+ph+
         '<div class="bd"><h3>'+esc(it.model)+'</h3><div class="spec">'+esc(spec)+'</div>'+
         '<div class="price">'+(it.price==null?"價格洽詢":'<small>NT$</small> '+fmt(it.price))+'</div>'+
         '<div class="meta">'+[it.battery!=null?"電池 "+it.battery+"%":"",it.grade?"外觀 "+esc(it.grade):""].filter(Boolean).join(" · ")+'</div>'+
         (it.note?'<span class="tag2">有瑕疵／維修，看詳情</span>':"")+
-        '<div class="id">#'+esc(it.id)+'</div></div>';
-      b.addEventListener("click",function(){openDetail(it);});
+        '<div class="id">#'+esc(it.id)+(it.needsCheck&&it.price!=null?'<span class="check-tag">售價需核對</span>':"")+'</div></div></button>'+
+        (it.price==null
+          ?'<button type="button" class="add-cart" data-ask="'+esc(it.id)+'">價格洽詢・詢問客服</button>'
+          :'<button type="button" class="add-cart" data-add="'+esc(it.id)+'">加入購物車</button>');
+      b.querySelector(".item-main").addEventListener("click",function(){openDetail(it);});
+      b.querySelector(".add-cart").addEventListener("click",function(){
+        if(it.price==null){openDetail(it);return;}
+        addToCart(it);
+      });
       grid.appendChild(b);
     });
+    syncAddButtons();
   }
   document.getElementById("q").addEventListener("input",function(e){S.q=e.target.value;render();});
   capSel.addEventListener("change",function(e){S.cap=e.target.value;render();});
@@ -918,6 +1029,210 @@ dialog::backdrop{background:rgba(0,0,0,.45)}
   document.getElementById("fBat").addEventListener("change",function(e){S.bat=+e.target.value;render();});
   document.getElementById("sort").addEventListener("change",function(e){S.sort=e.target.value;render();});
   render();
+  /* ===== 購物車：加入清單 → 抽屜看總價 → 複製明細 → 賣貨便結帳 =====
+     加入購物車後 30 分鐘內必須結帳：第一次加入起算、加購不延長，
+     逾時自動取消清空；按結帳前往賣貨便即停止倒數。 */
+  var MYSHIP="https://myship.7-11.com.tw/general/detail/GM2609186590652";
+  var CART=[];
+  var CART_LIMIT_MS=30*60*1000;
+  var cartDeadlineAt=null,cartTimerInt=null,cartExpired=false,cartCheckedOut=false,cartWarned5=false,cartCheckoutKind=null;
+  var cartDlg=document.getElementById("cartDlg");
+  function cartRemainingMs(){return cartDeadlineAt==null?null:cartDeadlineAt-Date.now();}
+  function fmtClock(ms){
+    var s=Math.max(0,Math.ceil(ms/1000));
+    return Math.floor(s/60)+":"+(s%60<10?"0":"")+(s%60);
+  }
+  function updateCartTimerUI(){
+    var clock=document.getElementById("cartClock"),banner=document.getElementById("cartDeadline");
+    var rem=cartRemainingMs();
+    if(!CART.length||cartCheckedOut||rem==null){
+      clock.hidden=true;
+    }else{
+      clock.hidden=false;
+      clock.textContent=fmtClock(rem);
+      clock.classList.toggle("urgent",rem<=5*60*1000);
+    }
+    if(!CART.length){banner.hidden=true;banner.className="cart-deadline";banner.innerHTML="";return;}
+    banner.hidden=false;
+    if(cartCheckedOut){
+      banner.className="cart-deadline done";
+      banner.innerHTML=cartCheckoutKind==="line"
+        ?"已複製訂單明細。請加 LINE 客服 0966220779 貼上明細確認匯款，確認入帳後寄順豐速運（不含週六、週日），中午左右完成下單最快隔天到；未確認匯款不算保留。"
+        :"已前往賣貨便結帳。請在賣貨便完成下單，並把訂單明細貼給 LINE 客服確認編號；未完成下單不算保留。";
+    }else if(rem!=null){
+      var urgent=rem<=5*60*1000;
+      banner.className="cart-deadline"+(urgent?" urgent":"");
+      banner.innerHTML=(urgent?"快到期了！":"")+"請在 <b>"+fmtClock(rem)+"</b> 內完成結帳，逾時購物車自動取消清空。";
+    }
+  }
+  function stopCartTimer(){if(cartTimerInt){clearInterval(cartTimerInt);cartTimerInt=null;}}
+  function resetCartTimer(){
+    stopCartTimer();cartDeadlineAt=null;cartCheckedOut=false;cartWarned5=false;cartCheckoutKind=null;
+  }
+  function expireCart(){
+    CART=[];cartExpired=true;resetCartTimer();
+    document.getElementById("cartState").textContent="";
+    updateCartUI();
+    showToast("已超過 30 分鐘未結帳，購物車已自動取消");
+  }
+  function tickCartTimer(){
+    if(cartCheckedOut||cartDeadlineAt==null||!CART.length)return;
+    var rem=cartRemainingMs();
+    if(rem<=0){expireCart();return;}
+    if(rem<=5*60*1000&&!cartWarned5){
+      cartWarned5=true;
+      if(!cartDlg.open)showToast("購物車剩不到 5 分鐘，請盡快結帳，逾時自動取消");
+    }
+    updateCartTimerUI();
+  }
+  function startCartDeadline(){
+    cartDeadlineAt=Date.now()+CART_LIMIT_MS;
+    cartExpired=false;cartCheckedOut=false;cartWarned5=false;cartCheckoutKind=null;
+    stopCartTimer();
+    cartTimerInt=setInterval(tickCartTimer,1000);
+  }
+  document.addEventListener("visibilitychange",function(){if(!document.hidden)tickCartTimer();});
+  window.addEventListener("focus",tickCartTimer);
+  function cartItems(){return CART.map(function(id){return INVENTORY.find(function(i){return i.id===id;});}).filter(Boolean);}
+  function cartTotal(){return cartItems().reduce(function(a,i){return a+(i.price||0);},0);}
+  function syncAddButtons(){
+    var cart=(typeof CART!=="undefined"&&CART)||[];
+    document.querySelectorAll("[data-add]").forEach(function(btn){
+      var inCart=cart.indexOf(btn.getAttribute("data-add"))>-1;
+      btn.textContent=inCart?"已在購物車 ✓":"加入購物車";
+      btn.classList.toggle("in",inCart);
+    });
+    var dBtn=document.getElementById("dAddCart");
+    if(dBtn&&typeof cur!=="undefined"&&cur){
+      if(cur.price==null){dBtn.textContent="價格洽詢・詢問客服";}
+      else{
+        var inD=cart.indexOf(cur.id)>-1;
+        dBtn.textContent=inD?"已在購物車 ✓ 看購物車":"加入購物車";
+      }
+    }
+  }
+  var toastTimer=null;
+  function showToast(text){
+    var t=document.getElementById("toast");
+    document.getElementById("toastText").textContent=text;
+    t.hidden=false;
+    requestAnimationFrame(function(){t.classList.add("show");});
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){t.classList.remove("show");t.hidden=true;},3200);
+  }
+  function addToCart(it){
+    if(CART.indexOf(it.id)>-1){openCart();return;}
+    var first=!CART.length||cartDeadlineAt==null||cartCheckedOut;
+    CART.push(it.id);
+    if(first)startCartDeadline();
+    updateCartUI();
+    showToast(first
+      ?"已加入購物車，請於 30 分鐘內結帳，逾時自動取消"
+      :"已加入，結帳剩餘 "+fmtClock(cartRemainingMs())+"，逾時自動取消");
+  }
+  function updateCartUI(){
+    var items=cartItems();
+    var badge=document.getElementById("cartBadge");
+    badge.textContent=items.length;badge.hidden=items.length===0;
+    document.getElementById("cartTitleCount").textContent=items.length?"（"+items.length+" 台）":"";
+    document.getElementById("cartTotal").textContent="NT$"+fmt(cartTotal());
+    document.getElementById("cartFoot").style.display=items.length?"":"none";
+    var list=document.getElementById("cartList");
+    if(!items.length){
+      list.innerHTML=cartExpired
+        ?'<div class="cart-empty"><b style="color:var(--ink);font-size:1.1rem">購物車已自動取消</b><br>加入後超過 30 分鐘未結帳，已清空。想買請重新加入，並在 30 分鐘內結帳。<div style="margin-top:20px"><button class="btn primary" type="button" id="cartGoBuy">看現貨挑機</button></div></div>'
+        :'<div class="cart-empty"><b style="color:var(--ink);font-size:1.1rem">購物車是空的</b><br>在現貨卡片按「加入購物車」，加入後請在 30 分鐘內結帳，逾時自動取消。<div style="margin-top:20px"><button class="btn primary" type="button" id="cartGoBuy">看現貨挑機</button></div></div>';
+      document.getElementById("cartGoBuy").addEventListener("click",function(){
+        cartDlg.close();
+        var go=document.querySelector('[data-goto="buy"]');if(go)go.click();
+      });
+    }else{
+      list.innerHTML=items.map(function(it){
+        var spec=[it.cap,it.color,it.battery!=null?"電池 "+it.battery+"%":"",it.grade?"外觀 "+it.grade:""].filter(Boolean).join(" · ");
+        var thumb=PHOTOS[it.id]?'<img src="'+esc(PHOTOS[it.id])+'" alt="'+esc(it.model)+' 實拍照片" referrerpolicy="no-referrer" onerror="this.outerHTML=\'<div class=&quot;cart-thumb&quot;>照片整理中</div>\'">'
+          :'<div class="cart-thumb">照片整理中</div>';
+        return '<div class="cart-row">'+thumb+'<div class="ci"><b>'+esc(it.model)+'</b><div class="cs">'+esc(spec)+' · #'+esc(it.id)+'</div>'+
+          '<div class="cp">'+(it.price==null?"價格洽詢":"NT$"+fmt(it.price)+(it.needsCheck?'<span class="check-tag">售價需核對</span>':""))+'</div></div>'+
+          '<button type="button" class="cart-remove" data-remove="'+esc(it.id)+'" aria-label="移除 '+esc(it.model)+'">×</button></div>';
+      }).join("");
+      list.querySelectorAll("[data-remove]").forEach(function(btn){
+        btn.addEventListener("click",function(){
+          CART=CART.filter(function(id){return id!==btn.getAttribute("data-remove");});
+          if(!CART.length){resetCartTimer();cartExpired=false;}
+          document.getElementById("cartState").textContent="";
+          updateCartUI();
+        });
+      });
+    }
+    updateCartTimerUI();
+    syncAddButtons();
+  }
+  function orderText(){
+    var items=cartItems();
+    var lines=["【阿迪二手機購物車訂單】"];
+    items.forEach(function(it,i){
+      lines.push((i+1)+". #"+it.id+" "+it.model+(it.cap?" "+it.cap:"")+" "+it.color+
+        (it.battery!=null?" 電池"+it.battery+"%":"")+(it.grade?" 外觀"+it.grade:"")+
+        (it.price==null?" 價格洽詢":" NT$"+fmt(it.price)+(it.needsCheck?"（售價需核對）":"")));
+    });
+    lines.push("合計：NT$"+fmt(cartTotal())+"（共 "+items.length+" 台"+(items.some(function(i){return i.needsCheck;})?"，售價需核對、以客服確認為準":"")+"）");
+    if(cartDeadlineAt!=null&&!cartCheckedOut){
+      var d=new Date(cartDeadlineAt);
+      lines.push("購物車結帳期限："+d.getHours()+":"+(d.getMinutes()<10?"0":"")+d.getMinutes()+" 前（加入後 30 分鐘，逾時自動取消）");
+    }
+    lines.push("付款寄送：匯款寄順豐請加 LINE 客服 0966220779 確認匯款，確認入帳後寄順豐速運（不含週六、週日），中午左右完成下單最快隔天到；也可賣貨便下單。");
+    lines.push("請幫我確認這幾台還有沒有現貨。");
+    lines.push("賣貨便賣場："+MYSHIP);
+    return lines.join("\n");
+  }
+  function copySync(text){
+    var ta=document.createElement("textarea");ta.value=text;ta.style.position="fixed";ta.style.opacity="0";
+    document.body.appendChild(ta);ta.select();
+    var ok=false;try{ok=document.execCommand("copy");}catch(e){}
+    document.body.removeChild(ta);return ok;
+  }
+  function openCart(){tickCartTimer();document.getElementById("cartState").textContent="";updateCartUI();if(!cartDlg.open)cartDlg.showModal();}
+  document.getElementById("cartBtn").addEventListener("click",openCart);
+  document.getElementById("toastView").addEventListener("click",function(){
+    var t=document.getElementById("toast");t.classList.remove("show");t.hidden=true;openCart();
+  });
+  function beginCheckout(kind){
+    if(!CART.length)return false;
+    if(!cartCheckedOut&&cartDeadlineAt!=null&&cartRemainingMs()<=0){expireCart();return false;}
+    var text=orderText();
+    var ok=copySync(text);
+    if(!ok)copyText(text,function(){});
+    cartCheckedOut=true;cartCheckoutKind=kind;stopCartTimer();
+    updateCartTimerUI();
+    return ok;
+  }
+  document.getElementById("checkoutBtn").addEventListener("click",function(e){
+    var ok=beginCheckout("myship");
+    if(ok===false){e.preventDefault();return;}
+    document.getElementById("cartState").textContent=ok?
+      "訂單明細已複製 ✓ 到賣貨便下單後，把明細貼給 LINE 客服確認編號。":
+      "已前往賣貨便；明細沒複製成功，回來按「只複製訂單明細」再貼給客服。";
+  });
+  document.getElementById("checkoutLineBtn").addEventListener("click",function(){
+    var ok=beginCheckout("line");
+    if(ok===false)return;
+    document.getElementById("cartState").textContent=ok?
+      "訂單明細已複製 ✓ 加 LINE 客服 0966220779 貼上明細，確認匯款後寄順豐。":
+      "明細沒複製成功，先按「只複製訂單明細」，再加 LINE 客服 0966220779 貼上確認匯款。";
+    document.getElementById("phoneState").textContent="";
+    cartDlg.close();
+    lineDlg.showModal();
+  });
+  document.getElementById("cartCopyBtn").addEventListener("click",function(){
+    if(!CART.length)return;
+    if(!cartCheckedOut&&cartDeadlineAt!=null&&cartRemainingMs()<=0){expireCart();return;}
+    copyText(orderText(),function(){
+      document.getElementById("cartState").textContent="訂單明細已複製，貼到 LINE 給客服確認即可 ✓";});
+  });
+  document.getElementById("cartClear").addEventListener("click",function(){
+    CART=[];resetCartTimer();cartExpired=false;
+    document.getElementById("cartState").textContent="";updateCartUI();
+  });
   var detailDlg=document.getElementById("detailDlg"),askDlg=document.getElementById("askDlg"),lineDlg=document.getElementById("lineDlg");
   var cur=null;
   function openDetail(it){
@@ -925,7 +1240,7 @@ dialog::backdrop{background:rgba(0,0,0,.45)}
     document.getElementById("dTitle").textContent=it.model;
     document.getElementById("dSub").textContent=[it.cap,it.color].filter(Boolean).join(" · ")+" · 編號 #"+it.id;
     document.getElementById("dId").textContent="#"+it.id;
-    var specs=[["售價",it.price==null?"洽詢客服":"NT$"+fmt(it.price)],["容量／規格",it.cap||"—"],["顏色",it.color],
+    var specs=[["售價",it.price==null?"洽詢客服":"NT$"+fmt(it.price)+(it.needsCheck?"（需核對）":"")],["容量／規格",it.cap||"—"],["顏色",it.color],
       ["電池健康",it.battery!=null?it.battery+"%":"詢問客服"],["外觀等級",it.grade||"詢問客服"],["盒裝","詢問客服"]];
     document.getElementById("dSpecs").innerHTML=specs.map(function(s){
       return "<div><b>"+esc(s[0])+"</b>"+esc(s[1])+"</div>";}).join("");
@@ -937,8 +1252,15 @@ dialog::backdrop{background:rgba(0,0,0,.45)}
     if(PHOTOS[it.id]){dimg.src=PHOTOS[it.id];
       dimg.alt=it.model+" "+[it.cap,it.color].filter(Boolean).join(" ")+" 實拍照片";dimg.hidden=false;}
     else{dimg.removeAttribute("src");dimg.hidden=true;}
+    syncAddButtons();
     detailDlg.showModal();
   }
+  document.getElementById("dAddCart").addEventListener("click",function(){
+    if(!cur)return;
+    if(cur.price==null){document.getElementById("askBtn").click();return;}
+    if(CART.indexOf(cur.id)>-1){detailDlg.close();openCart();return;}
+    addToCart(cur);
+  });
   document.getElementById("askBtn").addEventListener("click",function(){
     if(!cur)return;
     document.getElementById("askMsg").textContent=
@@ -961,10 +1283,11 @@ dialog::backdrop{background:rgba(0,0,0,.45)}
   document.getElementById("phoneCopy").addEventListener("click",function(){
     copyText(PHONE,function(){document.getElementById("phoneState").textContent="已複製電話號碼 ✓";});
   });
+  updateCartUI();
   document.querySelectorAll("[data-close]").forEach(function(b){
     b.addEventListener("click",function(){b.closest("dialog").close();});
   });
-  [detailDlg,askDlg,lineDlg].forEach(function(d){
+  [detailDlg,askDlg,lineDlg,cartDlg].forEach(function(d){
     d.addEventListener("click",function(e){if(e.target===d)d.close();});
   });
   /* ===== 收購估價（2026-12-26 基準拉高至與同業艾薇通訊相近：
